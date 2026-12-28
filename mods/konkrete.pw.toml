@@ -1,0 +1,13 @@
+name = "Konkrete"
+filename = "konkrete_neoforge_1.11.2_MC_26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/J81TRJWm/versions/dv21XPjD/konkrete_neoforge_1.11.2_MC_26.4.jar"
+hash-format = "sha512"
+hash = "c81cb0670496df1222155f51276490f8fc0769c1a077f368ed8e204b7cedc510d7e2f9a9fe60150a5e21d7ab12f2a64c4aff1c0ccdeb201327f1284aab33fcd0"
+
+[update]
+[update.modrinth]
+mod-id = "J81TRJWm"
+version = "dv21XPjD"

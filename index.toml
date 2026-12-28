@@ -1,2 +1,106 @@
 hash-format = "sha256"
-files = []
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "72f97713af7726f5c19541fa5ea9f5b6e2025c0fff3f3ded0bf14f543465189b"
+metafile = true
+
+[[files]]
+file = "mods/euphoria-patches.pw.toml"
+hash = "bf615dd658ed81b7ace04f64d533831217e1c7e36025feafd01bf83df315c04f"
+metafile = true
+
+[[files]]
+file = "mods/inventory-essentials.pw.toml"
+hash = "0e6ba28334432d557144d6c1d7cc95bc1c55456c4527383e8216bbd938bcc04c"
+metafile = true
+
+[[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "53b6eaab161c8ce9313720a7dd96fd8ff0c69ec2ec75cbd571d33eecf9538861"
+metafile = true
+
+[[files]]
+file = "mods/inventoryhudplus.pw.toml"
+hash = "355208956104906412eb26d368fb8be9a0f42d29552c8c96b1cb3fa0e20d9e3b"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "b33f52361b03d4fa4174844c11dae732f237bdf09f599e8c2e57706ddf333aac"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "4dcea380e9d8ed538077a639156633d4e307ce606aa27166e44ff8b9f4a75d68"
+metafile = true
+
+[[files]]
+file = "mods/just-zoom.pw.toml"
+hash = "bf97c6937ad9c292103d4b1d2fc8514ba41dda3e462bfbc0c7d8422ae3979162"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "f6cc5ce269607f449c93acac38d677a837cf70655f385533d2c14877d89bbceb"
+metafile = true
+
+[[files]]
+file = "mods/libipn.pw.toml"
+hash = "42da3048e562c62ea3e326cf3b29c924ad6807dfbb19f86c1b93723254059390"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "ead07c064a1f943acfc16a93e9e1d1920716bbb4a7866e259a50cdaa5206d14d"
+metafile = true
+
+[[files]]
+file = "mods/pf-emi.pw.toml"
+hash = "e08a1fd521abb0c7e178cd5cad87936bb525b258537ab656f522422444ff2b49"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "a4e0e4ab9a5f5f05f81bb9580e9665dc28daf758935018fd5f8a67da509b03b0"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "857a56ec3f7b5da12864c376a6bbd6bc689237018dda41b47324d381adf21a70"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "0703ef2a028e6c651fb300490daa144ec29b740f25752ac7a58f6ee0813a7582"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bliss-shader.pw.toml"
+hash = "f25a34e083b05071711bb97464a0bd6c2f5fc6e4c0bc650ee2d133508c21a868"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+hash = "15f1c95c6a4a73544631ac721fee5196a37ce7dce5e9c8830270139a802eb605"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "80af4c44d04126210e622677a7f0331bb6fb17abda4be5fb7fe9561f3a0fe470"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "27654e2c28fc84bae0a3426d4cb5e08271f4f32f8682ab5a05ce896f763a51c3"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "8060f21acc11714131339d8b1503cbfe4408785d902c276f693681c7b5d14e16"
+metafile = true
+
+[[files]]
+file = "shaderpacks/solas-shader.pw.toml"
+hash = "b7d848252184ddb238fa582f4441fb283b769325cd01e2e62a04ffe0142c1c86"
+metafile = true

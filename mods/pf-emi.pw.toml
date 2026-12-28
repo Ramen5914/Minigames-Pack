@@ -1,0 +1,13 @@
+name = "EMI - Port Forward"
+filename = "0.1.0+26.4.1+neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/TfSvU3a3/versions/dG1ZcsiH/0.1.0%2B26.4.1%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "1c784fe197df4599178932c9c4835e98bf9562a200284df3152262a800d4d269ceb12ff22d2188122055f4267a4362faa60c6c751e345df34cdde84dcb3abcec"
+
+[update]
+[update.modrinth]
+mod-id = "TfSvU3a3"
+version = "dG1ZcsiH"
